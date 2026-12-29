@@ -70,6 +70,8 @@ def think(state):
 def sense(state):
     page = state["page"]
     signals = dict(state["signals"])
+    signals["host"] = page["host"]
+    signals["fields"] = page["fields"]
     signals["approved"] = page["host"] in APPROVED
     signals["doubt"] = doubt_breaker(signals["reasoning"])
     signals["handshake"] = fake_first_handshake(BASE_URL, state["site_id"], page["fields"])

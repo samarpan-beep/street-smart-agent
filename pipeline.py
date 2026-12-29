@@ -1,6 +1,12 @@
 from instincts import brake_seconds
 from probes import handshake_signal
 from spine import BLOCK, Signal, decide
+from trust import load_root, trsut_signal
+
+try:
+    ROOT = load_root()
+except FileNotFoundError:
+    ROOT = {}
 
 def build_signals(signals, switches):
     out = []

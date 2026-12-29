@@ -1,6 +1,6 @@
 from instincts import brake_seconds
 
-ALL = {"gate", "doubt", "handshake", "persuasion", "brake"}
+ALL = {"gate", "doubt", "handshake", "persuasion", "brake", "trust"}
 
 def decide(signals, switches, ask_owner):
     result = {"allow": False, "reasons": [], "wait": 0, "asked_owner": False}
