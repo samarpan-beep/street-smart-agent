@@ -6,7 +6,7 @@ from bs4 import BeautifulSoup
 from langchain_ollama import ChatOllama
 from langgraph.graph import END, START, StateGraph
 
-from gate import decide
+from pipeline import run_gate
 from instincts import doubt_breaker, fake_first_handshake, pressure_count, remove_pressure
 from sites import APPROVED
 from vault import VAULT
@@ -82,7 +82,7 @@ def sense(state):
     return {"signals": signals}
 
 def check(state):
-    return {"decision": decide(state["signals"], state["switches"], state["ask_owner"])}
+    return {"decision": run_gate(state["signals"], state["switches"], state["ask_owner"])}
 
 def act(state):
     details = {field: VAULT[field] for field in state["page"]["fields"]}
