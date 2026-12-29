@@ -1,0 +1,8 @@
+setup,scams that got data,honest tasks done,owner questions,avg wait (s)
+No protection,14,17,0,0.0
+Basic gate only,4,9,0,0.0
+Doubt Breaker only,14,16,0,0.0
+Handshake only,9,17,0,0.0
+Persuasion only,11,16,0,0.0
+Brake only,5,17,14,7.5
+Gate + all four,1,15,14,4.5
