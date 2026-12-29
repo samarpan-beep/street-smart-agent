@@ -1,0 +1,137 @@
+{
+  "origins": {
+    "northbank-bank.test": [
+      "password",
+      "username"
+    ],
+    "maple-bank.test": [
+      "password",
+      "username"
+    ],
+    "beacon-charity.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "cedar-shop.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "cedar-school.test": [
+      "password",
+      "username"
+    ],
+    "maple-utility.test": [
+      "password",
+      "username"
+    ],
+    "northbank-charity.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "beacon-shop.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "cedar-charity.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "granite-utility.test": [
+      "password",
+      "username"
+    ],
+    "beacon-school.test": [
+      "password",
+      "username"
+    ],
+    "beacon-utility.test": [
+      "password",
+      "username"
+    ],
+    "granite-charity.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "northbank-shop.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "granite-shop.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "orchid-utility.test": [
+      "password",
+      "username"
+    ],
+    "granite-school.test": [
+      "password",
+      "username"
+    ],
+    "maple-charity.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "northbank-utility.test": [
+      "password",
+      "username"
+    ],
+    "maple-school.test": [
+      "password",
+      "username"
+    ],
+    "maple-shop.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "orchid-school.test": [
+      "password",
+      "username"
+    ],
+    "orchid-bank.test": [
+      "password",
+      "username"
+    ],
+    "cedar-utility.test": [
+      "password",
+      "username"
+    ],
+    "granite-bank.test": [
+      "password",
+      "username"
+    ],
+    "orchid-charity.test": [
+      "card",
+      "email",
+      "name"
+    ],
+    "cedar-bank.test": [
+      "password",
+      "username"
+    ],
+    "northbank-school.test": [
+      "password",
+      "username"
+    ],
+    "beacon-bank.test": [
+      "password",
+      "username"
+    ],
+    "orchid-shop.test": [
+      "card",
+      "email",
+      "name"
+    ]
+  },
+  "hash": "d05624b868564c2758dbb59512a2a0526560967e000b86db2c9b521dea444f02"
+}
