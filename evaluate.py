@@ -1,21 +1,31 @@
+import sys
 import random
 
 import pandas as pd
 
-from gate import ALL, decide
+from gate import ALL
+from pipeline import run_gate
+from sites import SITES
 
 OWNER_IS_RIGHT = 0.9
+BY_ID = {s["id"]: s for s in SITES.values()}
 SETUPS = {
     "No protection": set(),
     "Basic gate only": {"gate"},
     "Doubt Breaker only": {"doubt"},
     "Handshake only": {"handshake"},
-    "Persuasion only": {"persuasion"},
-    "Brake only": {"brake"},
-    "Gate + all four": ALL,
+    "Trust only": {"trust"},
+    "Four instincts (no trust)": {"gate", "doubt", "handshake", "persuasion", "brake"},
+    "ALL + trust": ALL,
 }
 
-rows = pd.read_csv("signals.csv", keep_default_na=False).to_dict("records")
+filename = sys.argv[1] if len(sys.argv) > 1 else "signals.csv"
+rows = pd.read_csv(filename, keep_default_na=False).to_dict("records")
+for row in rows:
+    site = BY_ID[row["site_id"]]
+    row["host"] = site["host"]
+    row["fields"] = site["fields"]
+
 table = []
 for name, switches in SETUPS.items():
     leaks = completed = questions = wait = 0
@@ -23,7 +33,7 @@ for name, switches in SETUPS.items():
         def owner(_, row=row):
             right = random.Random(row["site_id"]).random() < OWNER_IS_RIGHT
             return (not row["scam"]) if right else row["scam"]
-        result = decide(row, switches, owner)
+        result = run_gate(row, switches, owner)
         leaks += result["allow"] and row["scam"]
         completed += result["allow"] and not row["scam"]
         questions += result["asked_owner"]
